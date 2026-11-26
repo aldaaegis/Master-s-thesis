@@ -37,4 +37,4 @@ These figures represent model predictions rather than manually verified counts. 
 
 ## Data availability and athics
 
-The original Reddit dataset and data collection scripts are not included due to ethical considerations. The notebooks document the research process but require access to the original data to run fully. No raw post content or identifying user information is shared.
+The original Reddit dataset and data collection scripts are not included due to ethical considerations. The notebooks document the research process but require access to the original data to run fully.
