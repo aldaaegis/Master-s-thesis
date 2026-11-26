@@ -33,7 +33,7 @@ The fine-tuned RoBERTa model was then applied to the full corpus. It identified 
 
 Forced action was the most frequently predicted category (9.10%), followed by misdirection (7.20%), obstruction (2.79%) and sneaking (2.01%).
 
-These figures represent model predictions rather than manually verified counts. Qualitative analysis further explored how users describe experiences such as misleading interfaces, restricted choices, difficult cancellation processes and unexpected charges.
+Qualitative analysis further explored how users describe experiences such as misleading interfaces, restricted choices, difficult cancellation processes and unexpected charges.
 
 ## Data availability and athics
 
