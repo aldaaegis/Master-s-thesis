@@ -35,6 +35,6 @@ Forced action was the most frequently predicted category (9.10%), followed by mi
 
 Qualitative analysis further explored how users describe experiences such as misleading interfaces, restricted choices, difficult cancellation processes and unexpected charges.
 
-## Data availability and athics
+## Data availability and ethics
 
 The original Reddit dataset and data collection scripts are not included due to ethical considerations. The notebooks document the research process but require access to the original data to run fully.
