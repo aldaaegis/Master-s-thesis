@@ -27,7 +27,7 @@ The final classification focused on four categories: forced action, misdirection
 
 ## Results
 
-RoBERTa achieved a macro F1-score of **0.54**, compared with **0.44** for SBERT + Logistic Regression, on the held-out test dataset.
+RoBERTa achieved a macro F1-score of **0.54**, compared with **0.44** for SBERT + Logistic Regression, on the test dataset.
 
 The fine-tuned RoBERTa model was then applied to the full corpus. It identified 29,376 posts (18.41%) as containing at least one of the four dark pattern categories.
 
